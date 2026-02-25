@@ -1,0 +1,121 @@
+# Project: Appointment_system
+# Makefile created by Dev-C++ 5.11
+
+CPP      = g++.exe -D__DEBUG__
+CC       = gcc.exe -D__DEBUG__
+WINDRES  = windres.exe
+OBJ      = main.o CButton.o CEdit.o CLabel.o CLoginWin.o CTools.o CtrlBase.o CUser.o CWindow.o CDoctor.o CPatient.o CComboBox.o CData.o CAdminWin.o CDoctorWin.o CPatientWin.o CWelcomeWin.o CRegistWin.o CPatientWin_PersonalCenter.o CTable.o CAdminUserQueryWin.o CAdminDoctorQueryWin.o CAdminModifyPositionWin.o CAdmin_AddDoctorWin.o CAdminDeptQueryWin.o CAppointment.o CPatientGetTicketWin.o CPatientVerifyWin.o CPatientHistoryWin.o CDoctorPasswordWin.o CDoctorVisitQueryWin.o CDoctorAppointmentDetailWin.o
+LINKOBJ  = main.o CButton.o CEdit.o CLabel.o CLoginWin.o CTools.o CtrlBase.o CUser.o CWindow.o CDoctor.o CPatient.o CComboBox.o CData.o CAdminWin.o CDoctorWin.o CPatientWin.o CWelcomeWin.o CRegistWin.o CPatientWin_PersonalCenter.o CTable.o CAdminUserQueryWin.o CAdminDoctorQueryWin.o CAdminModifyPositionWin.o CAdmin_AddDoctorWin.o CAdminDeptQueryWin.o CAppointment.o CPatientGetTicketWin.o CPatientVerifyWin.o CPatientHistoryWin.o CDoctorPasswordWin.o CDoctorVisitQueryWin.o CDoctorAppointmentDetailWin.o
+LIBS     = -L"D:/DevCpp/DevC/Dev-Cpp_V5.1/MinGW64/lib" -L"D:/DevCpp/DevC/Dev-Cpp_V5.1/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc -g3
+INCS     = -I"D:/DevCpp/DevC/Dev-Cpp_V5.1/MinGW64/include" -I"D:/DevCpp/DevC/Dev-Cpp_V5.1/MinGW64/x86_64-w64-mingw32/include" -I"D:/DevCpp/DevC/Dev-Cpp_V5.1/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include"
+CXXINCS  = -I"D:/DevCpp/DevC/Dev-Cpp_V5.1/MinGW64/include" -I"D:/DevCpp/DevC/Dev-Cpp_V5.1/MinGW64/x86_64-w64-mingw32/include" -I"D:/DevCpp/DevC/Dev-Cpp_V5.1/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"D:/DevCpp/DevC/Dev-Cpp_V5.1/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++"
+BIN      = Appointment_system.exe
+CXXFLAGS = $(CXXINCS) -g3
+CFLAGS   = $(INCS) -g3
+RM       = rm.exe -f
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${RM} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+main.o: main.cpp
+	$(CPP) -c main.cpp -o main.o $(CXXFLAGS)
+
+CButton.o: CButton.cpp
+	$(CPP) -c CButton.cpp -o CButton.o $(CXXFLAGS)
+
+CEdit.o: CEdit.cpp
+	$(CPP) -c CEdit.cpp -o CEdit.o $(CXXFLAGS)
+
+CLabel.o: CLabel.cpp
+	$(CPP) -c CLabel.cpp -o CLabel.o $(CXXFLAGS)
+
+CLoginWin.o: CLoginWin.cpp
+	$(CPP) -c CLoginWin.cpp -o CLoginWin.o $(CXXFLAGS)
+
+CTools.o: CTools.cpp
+	$(CPP) -c CTools.cpp -o CTools.o $(CXXFLAGS)
+
+CtrlBase.o: CtrlBase.cpp
+	$(CPP) -c CtrlBase.cpp -o CtrlBase.o $(CXXFLAGS)
+
+CUser.o: CUser.cpp
+	$(CPP) -c CUser.cpp -o CUser.o $(CXXFLAGS)
+
+CWindow.o: CWindow.cpp
+	$(CPP) -c CWindow.cpp -o CWindow.o $(CXXFLAGS)
+
+CDoctor.o: CDoctor.cpp
+	$(CPP) -c CDoctor.cpp -o CDoctor.o $(CXXFLAGS)
+
+CPatient.o: CPatient.cpp
+	$(CPP) -c CPatient.cpp -o CPatient.o $(CXXFLAGS)
+
+CComboBox.o: CComboBox.cpp
+	$(CPP) -c CComboBox.cpp -o CComboBox.o $(CXXFLAGS)
+
+CData.o: CData.cpp
+	$(CPP) -c CData.cpp -o CData.o $(CXXFLAGS)
+
+CAdminWin.o: CAdminWin.cpp
+	$(CPP) -c CAdminWin.cpp -o CAdminWin.o $(CXXFLAGS)
+
+CDoctorWin.o: CDoctorWin.cpp
+	$(CPP) -c CDoctorWin.cpp -o CDoctorWin.o $(CXXFLAGS)
+
+CPatientWin.o: CPatientWin.cpp
+	$(CPP) -c CPatientWin.cpp -o CPatientWin.o $(CXXFLAGS)
+
+CWelcomeWin.o: CWelcomeWin.cpp
+	$(CPP) -c CWelcomeWin.cpp -o CWelcomeWin.o $(CXXFLAGS)
+
+CRegistWin.o: CRegistWin.cpp
+	$(CPP) -c CRegistWin.cpp -o CRegistWin.o $(CXXFLAGS)
+
+CPatientWin_PersonalCenter.o: CPatientWin_PersonalCenter.cpp
+	$(CPP) -c CPatientWin_PersonalCenter.cpp -o CPatientWin_PersonalCenter.o $(CXXFLAGS)
+
+CTable.o: CTable.cpp
+	$(CPP) -c CTable.cpp -o CTable.o $(CXXFLAGS)
+
+CAdminUserQueryWin.o: CAdminUserQueryWin.cpp
+	$(CPP) -c CAdminUserQueryWin.cpp -o CAdminUserQueryWin.o $(CXXFLAGS)
+
+CAdminDoctorQueryWin.o: CAdminDoctorQueryWin.cpp
+	$(CPP) -c CAdminDoctorQueryWin.cpp -o CAdminDoctorQueryWin.o $(CXXFLAGS)
+
+CAdminModifyPositionWin.o: CAdminModifyPositionWin.cpp
+	$(CPP) -c CAdminModifyPositionWin.cpp -o CAdminModifyPositionWin.o $(CXXFLAGS)
+
+CAdmin_AddDoctorWin.o: CAdmin_AddDoctorWin.cpp
+	$(CPP) -c CAdmin_AddDoctorWin.cpp -o CAdmin_AddDoctorWin.o $(CXXFLAGS)
+
+CAdminDeptQueryWin.o: CAdminDeptQueryWin.cpp
+	$(CPP) -c CAdminDeptQueryWin.cpp -o CAdminDeptQueryWin.o $(CXXFLAGS)
+
+CAppointment.o: CAppointment.cpp
+	$(CPP) -c CAppointment.cpp -o CAppointment.o $(CXXFLAGS)
+
+CPatientGetTicketWin.o: CPatientGetTicketWin.cpp
+	$(CPP) -c CPatientGetTicketWin.cpp -o CPatientGetTicketWin.o $(CXXFLAGS)
+
+CPatientVerifyWin.o: CPatientVerifyWin.cpp
+	$(CPP) -c CPatientVerifyWin.cpp -o CPatientVerifyWin.o $(CXXFLAGS)
+
+CPatientHistoryWin.o: CPatientHistoryWin.cpp
+	$(CPP) -c CPatientHistoryWin.cpp -o CPatientHistoryWin.o $(CXXFLAGS)
+
+CDoctorPasswordWin.o: CDoctorPasswordWin.cpp
+	$(CPP) -c CDoctorPasswordWin.cpp -o CDoctorPasswordWin.o $(CXXFLAGS)
+
+CDoctorVisitQueryWin.o: CDoctorVisitQueryWin.cpp
+	$(CPP) -c CDoctorVisitQueryWin.cpp -o CDoctorVisitQueryWin.o $(CXXFLAGS)
+
+CDoctorAppointmentDetailWin.o: CDoctorAppointmentDetailWin.cpp
+	$(CPP) -c CDoctorAppointmentDetailWin.cpp -o CDoctorAppointmentDetailWin.o $(CXXFLAGS)

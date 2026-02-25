@@ -1,0 +1,12 @@
+﻿  正在清理远程项目目录
+  正在验证源
+  正在将源远程复制到“192.168.209.130”
+  正在验证体系结构
+  正在验证体系结构
+  正在启动远程生成
+  正在编译源:
+  testclient.cpp
+E:\VScode_Project\Tests\Driving360_Server\Driving360_Server\testclient.cpp(4,23): error : DBConnect.h: 没有那个文件或目录
+E:\VScode_Project\Tests\Driving360_Server\Driving360_Server\testclient.cpp(4,23): error :  #include "DBConnect.h"
+E:\VScode_Project\Tests\Driving360_Server\Driving360_Server\testclient.cpp(4,23): error :                        ^
+E:\VScode_Project\Tests\Driving360_Server\Driving360_Server\testclient.cpp(4,23): error : compilation terminated.

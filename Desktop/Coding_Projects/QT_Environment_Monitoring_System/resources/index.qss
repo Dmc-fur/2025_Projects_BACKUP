@@ -1,0 +1,43 @@
+/* ================= 全局：放大并变白 ================= */
+
+QLabel {
+    font-size: 20px; / 设置字体大小 /
+    font-weight: bold; / 设置字体加粗 /
+    color: #ffffff; / 设置字体颜色为白色 /
+}
+
+#lefeWidget QPunshButton
+{
+    width:150px;
+    height:40px;
+    line-height:40px;
+    background:black;
+    font-size:20px;
+    color:white;
+}
+
+#lefeWidget QPunshButton:hover
+{
+    width:150px;
+    height:40px;
+    line-height:40px;
+    background:black;
+    font-size:24px;
+    color:green;
+}
+
+/* ================= QMessageBox 恢复正常 ================= */
+/* 文本恢复系统前景色；字号设为常见默认*/
+QMessageBox, QMessageBox * {
+    color: palette(window-text);
+    font-size: 10pt;
+}
+/* 按钮文字用系统按钮文本色 */
+QMessageBox QPushButton {
+    color: palette(button-text);
+}
+/* 保险起见显式覆盖内部的标签 */
+QMessageBox QLabel {
+    color: palette(window-text);
+    font-size: 10pt;
+}

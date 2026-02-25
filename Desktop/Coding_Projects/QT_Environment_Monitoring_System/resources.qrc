@@ -1,0 +1,29 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/index.qss</file>
+        <file>resources/images/背景.png</file>
+        <file>resources/images/功能.png</file>
+        <file>resources/images/光照.png</file>
+        <file>resources/images/光照2.png</file>
+        <file>resources/images/光照3.png</file>
+        <file>resources/images/回放.png</file>
+        <file>resources/images/湿度.png</file>
+        <file>resources/images/湿度2.png</file>
+        <file>resources/images/湿度3.png</file>
+        <file>resources/images/视频.png</file>
+        <file>resources/images/四通道.png</file>
+        <file>resources/images/温度.png</file>
+        <file>resources/images/温度2.png</file>
+        <file>resources/images/温度3.png</file>
+        <file>resources/images/一通道.png</file>
+        <file>resources/images/player03.png</file>
+        <file>resources/images/智能监控可视化界面.jpg</file>
+        <file>resources/images/player02.png</file>
+        <file>resources/images/bg02.jpg</file>
+        <file>resources/images/flag01.png</file>
+        <file>resources/images/player07.png</file>
+        <file>resources/images/bg03.jpg</file>
+        <file>resources/images/bg_playback.png</file>
+        <file>resources/images/背景2.png</file>
+    </qresource>
+</RCC>

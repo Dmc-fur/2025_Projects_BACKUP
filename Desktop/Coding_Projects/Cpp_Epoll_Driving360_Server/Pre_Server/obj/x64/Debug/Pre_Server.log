@@ -1,0 +1,94 @@
+﻿  正在清理远程项目目录
+  正在验证源
+  正在将源远程复制到“192.168.209.130”
+  正在验证体系结构
+  正在验证体系结构
+  正在启动远程生成
+  正在编译源:
+  BaseTask.cpp
+  CBaseSocket.cpp
+  ChildTask.cpp
+  CHostAddress.cpp
+  CTcpServer.cpp
+  CThreadPool.cpp
+  EpollServer.cpp
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(13,17): warning : conversion to ‘uint16_t {aka short unsigned int}’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(13,17): warning :              crc ^= (uint16_t)data[i];  // 异或输入字节
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(13,17): warning :                  ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(16,25): warning : conversion to ‘uint16_t {aka short unsigned int}’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(16,25): warning :                      crc >>= 1;
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(16,25): warning :                          ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(20,25): warning : conversion to ‘uint16_t {aka short unsigned int}’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(20,25): warning :                      crc >>= 1;
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(20,25): warning :                          ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(30,22): warning : conversion to ‘char’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(30,22): warning :          outBuffer[0] = (crc >> 8) & 0xFF;  // 高8位
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(30,22): warning :                       ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(31,22): warning : conversion to ‘char’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(31,22): warning :          outBuffer[1] = crc & 0xFF;         // 低8位
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(31,22): warning :                       ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(84,21): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(84,21): warning :                  res = read(curfd, this->resbuf, sizeof(this->resbuf));
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(84,21): warning :                      ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(167,40): warning : conversion to ‘int’ from ‘long unsigned int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(167,40): warning :          int needLen = sizeof(head) + h.length;
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(167,40): warning :                                         ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(358,73): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(358,73): warning :                      int ret = send(clientfd, sendBuf, sizeof(sendBuf), 0);
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(358,73): warning :                                                                          ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(392,73): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(392,73): warning :                      int ret = send(clientfd, sendBuf, sizeof(sendBuf), 0);
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\EpollServer.cpp(392,73): warning :                                                                          ^
+  ImageListTask.cpp
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\ImageListTask.cpp(70,55): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\ImageListTask.cpp(70,55): warning :      int n1 = write(clientfd, &resHead, sizeof(resHead));
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\ImageListTask.cpp(70,55): warning :                                                        ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\ImageListTask.cpp(77,57): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\ImageListTask.cpp(77,57): warning :      int n2 = write(clientfd, &listBody, sizeof(listBody));
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\ImageListTask.cpp(77,57): warning :                                                          ^
+  ImageSaveSender.cpp
+  ImageUploadManager.cpp
+  main.cpp
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(13,17): warning : conversion to ‘uint16_t {aka short unsigned int}’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(13,17): warning :              crc ^= (uint16_t)data[i];  // 异或输入字节
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(13,17): warning :                  ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(16,25): warning : conversion to ‘uint16_t {aka short unsigned int}’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(16,25): warning :                      crc >>= 1;
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(16,25): warning :                          ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(20,25): warning : conversion to ‘uint16_t {aka short unsigned int}’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(20,25): warning :                      crc >>= 1;
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(20,25): warning :                          ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(30,22): warning : conversion to ‘char’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(30,22): warning :          outBuffer[0] = (crc >> 8) & 0xFF;  // 高8位
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(30,22): warning :                       ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(31,22): warning : conversion to ‘char’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(31,22): warning :          outBuffer[1] = crc & 0xFF;         // 低8位
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\CRCUtil.h(31,22): warning :                       ^
+  PlayRecordTask.cpp
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\PlayRecordTask.cpp(92,49): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\PlayRecordTask.cpp(92,49): warning :      int w1 = write(fd, &resHead, sizeof(resHead));
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\PlayRecordTask.cpp(92,49): warning :                                                  ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\PlayRecordTask.cpp(99,39): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\PlayRecordTask.cpp(99,39): warning :      int w2 = write(fd, &fb, sizeof(fb));
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\PlayRecordTask.cpp(99,39): warning :                                        ^
+  PostToPreMemory.cpp
+  PreServerIpc.cpp
+  PreToPostMemory.cpp
+  RegTask.cpp
+  SharedMemory.cpp
+  SmsSender.cpp
+  VCodeManager.cpp
+  VCodeTask.cpp
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\VCodeTask.cpp(21,17): warning : conversion to ‘__gnu_cxx::__alloc_traits<std::allocator<char> >::value_type {aka char}’ from ‘int’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\VCodeTask.cpp(21,17): warning :          code[i] = '0' + rand() % 10;
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\VCodeTask.cpp(21,17): warning :                  ^
+  VideoListTask.cpp
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\VideoListTask.cpp(94,49): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\VideoListTask.cpp(94,49): warning :      int w1 = write(fd, &resHead, sizeof(resHead));
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\VideoListTask.cpp(94,49): warning :                                                  ^
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\VideoListTask.cpp(101,39): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\VideoListTask.cpp(101,39): warning :      int w2 = write(fd, &fl, sizeof(fl));
+E:\VScode_Project\Tests\Driving360_Server\Pre_Server\VideoListTask.cpp(101,39): warning :                                        ^
+  VideoTask.cpp
+  正在链接对象
+  Pre_Server.vcxproj -> E:\VScode_Project\Tests\Driving360_Server\Pre_Server\bin\x64\Debug\Pre_Server.out

@@ -1,0 +1,18 @@
+﻿  正在清理远程项目目录
+  正在验证源
+  正在将源远程复制到“192.168.209.130”
+  正在验证体系结构
+  正在验证体系结构
+  正在启动远程生成
+  正在编译源:
+  DBConnect.cpp
+  ImageInfoOp.cpp
+  main.cpp
+  OperationLogOp.cpp
+  PostToPreMemory.cpp
+  PreToPostMemory.cpp
+  SharedMemory.cpp
+  UserInfoOp.cpp
+  VideoInfoOp.cpp
+  正在链接对象
+  Post_Server.vcxproj -> E:\VScode_Project\Tests\Driving360_Server\Post_Server\bin\x64\Debug\Post_Server.out

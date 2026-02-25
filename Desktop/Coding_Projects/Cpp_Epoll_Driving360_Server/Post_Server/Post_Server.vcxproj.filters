@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="IPC">
+      <UniqueIdentifier>{09625057-e0df-4324-b3b4-028d1324ec11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MySQL">
+      <UniqueIdentifier>{f785219c-0f1f-4686-a8a4-b97cda3c133b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="protocol.h" />
+    <ClInclude Include="ShmPacket.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="SharedMemory.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="PreToPostMemory.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="PostToPreMemory.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="DBConnect.h">
+      <Filter>MySQL</Filter>
+    </ClInclude>
+    <ClInclude Include="UserInfoOp.h">
+      <Filter>MySQL</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageInfoOp.h">
+      <Filter>MySQL</Filter>
+    </ClInclude>
+    <ClInclude Include="VideoInfoOp.h">
+      <Filter>MySQL</Filter>
+    </ClInclude>
+    <ClInclude Include="OperationLogOp.h">
+      <Filter>MySQL</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SharedMemory.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="PreToPostMemory.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="PostToPreMemory.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="DBConnect.cpp">
+      <Filter>MySQL</Filter>
+    </ClCompile>
+    <ClCompile Include="UserInfoOp.cpp">
+      <Filter>MySQL</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageInfoOp.cpp">
+      <Filter>MySQL</Filter>
+    </ClCompile>
+    <ClCompile Include="VideoInfoOp.cpp">
+      <Filter>MySQL</Filter>
+    </ClCompile>
+    <ClCompile Include="OperationLogOp.cpp">
+      <Filter>MySQL</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

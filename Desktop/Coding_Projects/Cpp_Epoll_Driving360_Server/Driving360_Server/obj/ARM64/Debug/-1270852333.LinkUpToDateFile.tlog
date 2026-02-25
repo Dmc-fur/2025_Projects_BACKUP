@@ -1,0 +1,1 @@
+g++ -o "/root/projects/Driving360_Server/bin/ARM64/Debug/Driving360_Server.out" -Wl,--no-undefined -Wl,-z,relro -Wl,-z,now -Wl,-z,noexecstack /root/projects/Driving360_Server/obj/ARM64/Debug/testclient.o

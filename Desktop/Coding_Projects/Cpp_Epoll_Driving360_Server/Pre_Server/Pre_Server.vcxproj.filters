@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Tasks">
+      <UniqueIdentifier>{041ff2b4-5c0c-488d-aa3f-697aa868105f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Thread">
+      <UniqueIdentifier>{39d68577-8839-4183-93f7-8b8f3d462e75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="IPC">
+      <UniqueIdentifier>{ee42a3b9-2fc4-42bc-b5c2-cae3bb56e221}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="VCode - 验证码">
+      <UniqueIdentifier>{cd7de50f-2f0d-4557-80ab-ce280b8d07c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImageUpload">
+      <UniqueIdentifier>{61c35cbd-3e56-4245-a5d4-2cc66cfc0958}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CBaseSocket.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="CHostAddress.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="CTcpServer.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="EpollServer.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="CThreadPool.cpp">
+      <Filter>Thread</Filter>
+    </ClCompile>
+    <ClCompile Include="ChildTask.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="BaseTask.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="SharedMemory.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="PreToPostMemory.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="PostToPreMemory.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="PreServerIpc.cpp">
+      <Filter>IPC</Filter>
+    </ClCompile>
+    <ClCompile Include="RegTask.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="VCodeManager.cpp">
+      <Filter>VCode - 验证码</Filter>
+    </ClCompile>
+    <ClCompile Include="SmsSender.cpp">
+      <Filter>VCode - 验证码</Filter>
+    </ClCompile>
+    <ClCompile Include="VCodeTask.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageUploadManager.cpp">
+      <Filter>ImageUpload</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageSaveSender.cpp">
+      <Filter>ImageUpload</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageListTask.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayRecordTask.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="VideoListTask.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="VideoTask.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="protocol.h" />
+    <ClInclude Include="CBaseSocket.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="CHostAddress.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="CTcpServer.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="EpollServer.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="CThreadPool.h">
+      <Filter>Thread</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseTask.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="ChildTask.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="ShmPacket.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="SharedMemory.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="PreToPostMemory.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="PostToPreMemory.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="PreServerIpc.h">
+      <Filter>IPC</Filter>
+    </ClInclude>
+    <ClInclude Include="RegTask.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="VCodeManager.h">
+      <Filter>VCode - 验证码</Filter>
+    </ClInclude>
+    <ClInclude Include="SmsSender.h">
+      <Filter>VCode - 验证码</Filter>
+    </ClInclude>
+    <ClInclude Include="VCodeTask.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageUploadManager.h">
+      <Filter>ImageUpload</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageSaveSender.h">
+      <Filter>ImageUpload</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageListTask.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayRecordTask.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="VideoListTask.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="VideoTask.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="CRCUtil.h" />
+  </ItemGroup>
+</Project>
